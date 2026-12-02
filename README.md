@@ -18,28 +18,8 @@ Reliable, high performance TCP/HTTP load balancer and reverse proxy.
 | **Source** | [https://github.com/haproxy/haproxy](https://github.com/haproxy/haproxy) |
 | **Website** | [https://www.haproxy.org/](https://www.haproxy.org/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `3.4` / `3.4-pkg-latest` / `<version>` / `latest` / `pkg` / `pkg-latest` | HAProxy 3.4 release branch installed from FreeBSD latest packages. | Most users — recommended. |
-| `3.3` / `3.3-pkg-latest` / `<version>` | HAProxy 3.3 release branch installed from FreeBSD latest packages. | Alternative build. |
-| `3.2` / `3.2-pkg-latest` / `<version>` / `lts` | HAProxy 3.2 LTS release branch installed from FreeBSD latest packages. | Alternative build. |
-| `3.0` / `3.0-pkg-latest` / `<version>` | HAProxy 3.0 LTS release branch installed from FreeBSD latest packages. | Alternative build. |
-| `2.8` / `2.8-pkg-latest` / `<version>` | HAProxy 2.8 LTS release branch installed from FreeBSD latest packages. | Alternative build. |
-| `2.6` / `2.6-pkg-latest` / `<version>` | HAProxy 2.6 LTS release branch installed from FreeBSD latest packages. | Alternative build. |
-| `devel` / `devel-pkg-latest` | HAProxy development edge release branch installed from FreeBSD latest packages. | Alternative build. |
-| `3.4-lua` / `3.4-lua-pkg-latest` / `<version>-lua` / `lua` | HAProxy 3.4 release branch with Lua scripting enabled. | Alternative build. |
-| `3.3-lua` / `3.3-lua-pkg-latest` / `<version>-lua` | HAProxy 3.3 release branch with Lua scripting enabled. | Alternative build. |
-| `3.2-lua` / `3.2-lua-pkg-latest` / `<version>-lua` | HAProxy 3.2 LTS release branch with Lua scripting enabled. | Alternative build. |
-| `3.0-lua` / `3.0-lua-pkg-latest` / `<version>-lua` | HAProxy 3.0 LTS release branch with Lua scripting enabled. | Alternative build. |
-| `2.8-lua` / `2.8-lua-pkg-latest` / `<version>-lua` | HAProxy 2.8 LTS release branch with Lua scripting enabled. | Alternative build. |
-| `2.6-lua` / `2.6-lua-pkg-latest` / `<version>-lua` | HAProxy 2.6 LTS release branch with Lua scripting enabled. | Alternative build. |
-| `3.4-wolfssl` / `3.4-wolfssl-pkg-latest` / `<version>-wolfssl` / `wolfssl` | HAProxy 3.4 release branch built with WolfSSL TLS engine. | Alternative build. |
-| `3.3-wolfssl` / `3.3-wolfssl-pkg-latest` / `<version>-wolfssl` | HAProxy 3.3 release branch built with WolfSSL TLS engine. | Alternative build. |
-| `3.2-wolfssl` / `3.2-wolfssl-pkg-latest` / `<version>-wolfssl` | HAProxy 3.2 LTS release branch built with WolfSSL TLS engine. | Alternative build. |
-| `3.0-wolfssl` / `3.0-wolfssl-pkg-latest` / `<version>-wolfssl` | HAProxy 3.0 LTS release branch built with WolfSSL TLS engine. | Alternative build. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -128,6 +108,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **HAProxy** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install haproxy
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -173,6 +161,27 @@ Save as `bastille-compose.yml`, then run `bastille up`.
 | `80` | TCP | HTTP Listener |
 | `443` | TCP | HTTPS Listener (optional) |
 | `8404` | TCP | HAProxy Stats Page (optional) |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `3.4` / `3.4-pkg-latest` / `<version>` / `latest` / `pkg` / `pkg-latest` | HAProxy 3.4 release branch installed from FreeBSD latest packages. | Most users — recommended. |
+| `3.3` / `3.3-pkg-latest` / `<version>` | HAProxy 3.3 release branch installed from FreeBSD latest packages. | Alternative build. |
+| `3.2` / `3.2-pkg-latest` / `<version>` / `lts` | HAProxy 3.2 LTS release branch installed from FreeBSD latest packages. | Alternative build. |
+| `3.0` / `3.0-pkg-latest` / `<version>` | HAProxy 3.0 LTS release branch installed from FreeBSD latest packages. | Alternative build. |
+| `2.8` / `2.8-pkg-latest` / `<version>` | HAProxy 2.8 LTS release branch installed from FreeBSD latest packages. | Alternative build. |
+| `2.6` / `2.6-pkg-latest` / `<version>` | HAProxy 2.6 LTS release branch installed from FreeBSD latest packages. | Alternative build. |
+| `devel` / `devel-pkg-latest` | HAProxy development edge release branch installed from FreeBSD latest packages. | Alternative build. |
+| `3.4-lua` / `3.4-lua-pkg-latest` / `<version>-lua` / `lua` | HAProxy 3.4 release branch with Lua scripting enabled. | Alternative build. |
+| `3.3-lua` / `3.3-lua-pkg-latest` / `<version>-lua` | HAProxy 3.3 release branch with Lua scripting enabled. | Alternative build. |
+| `3.2-lua` / `3.2-lua-pkg-latest` / `<version>-lua` | HAProxy 3.2 LTS release branch with Lua scripting enabled. | Alternative build. |
+| `3.0-lua` / `3.0-lua-pkg-latest` / `<version>-lua` | HAProxy 3.0 LTS release branch with Lua scripting enabled. | Alternative build. |
+| `2.8-lua` / `2.8-lua-pkg-latest` / `<version>-lua` | HAProxy 2.8 LTS release branch with Lua scripting enabled. | Alternative build. |
+| `2.6-lua` / `2.6-lua-pkg-latest` / `<version>-lua` | HAProxy 2.6 LTS release branch with Lua scripting enabled. | Alternative build. |
+| `3.4-wolfssl` / `3.4-wolfssl-pkg-latest` / `<version>-wolfssl` / `wolfssl` | HAProxy 3.4 release branch built with WolfSSL TLS engine. | Alternative build. |
+| `3.3-wolfssl` / `3.3-wolfssl-pkg-latest` / `<version>-wolfssl` | HAProxy 3.3 release branch built with WolfSSL TLS engine. | Alternative build. |
+| `3.2-wolfssl` / `3.2-wolfssl-pkg-latest` / `<version>-wolfssl` | HAProxy 3.2 LTS release branch built with WolfSSL TLS engine. | Alternative build. |
+| `3.0-wolfssl` / `3.0-wolfssl-pkg-latest` / `<version>-wolfssl` | HAProxy 3.0 LTS release branch built with WolfSSL TLS engine. | Alternative build. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
