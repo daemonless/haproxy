@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T01:17:59Z",
+  "generated": "2026-12-04T13:00:33Z",
   "image": "haproxy",
   "tags": {
     "2.6-lua-pkg-latest-aarch64": {
-      "app_version": "2.6.36",
+      "app_version": "2.6.36_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:59:06Z",
+      "generated": "2026-12-04T12:34:47Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -267,7 +267,7 @@
               "LGPL21"
             ],
             "name": "haproxy26-lua",
-            "version": "2.6.36"
+            "version": "2.6.36_1"
           },
           {
             "licenses": [
@@ -281,14 +281,14 @@
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "lua53",
-            "version": "5.3.6_1"
+            "version": "5.3.6_2"
           },
           {
             "licenses": [
@@ -302,14 +302,14 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -342,9 +342,9 @@
       }
     },
     "2.6-pkg-latest-aarch64": {
-      "app_version": "2.6.36",
+      "app_version": "2.6.36_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:58:37Z",
+      "generated": "2026-12-04T12:34:17Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -606,7 +606,7 @@
               "LGPL21"
             ],
             "name": "haproxy26",
-            "version": "2.6.36"
+            "version": "2.6.36_1"
           },
           {
             "licenses": [
@@ -627,14 +627,14 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -667,9 +667,9 @@
       }
     },
     "2.8-lua-pkg-latest-aarch64": {
-      "app_version": "2.8.32",
+      "app_version": "2.8.32_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:59:02Z",
+      "generated": "2026-12-04T12:34:43Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -931,7 +931,7 @@
               "LGPL21"
             ],
             "name": "haproxy28-lua",
-            "version": "2.8.32"
+            "version": "2.8.32_1"
           },
           {
             "licenses": [
@@ -945,14 +945,14 @@
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "lua53",
-            "version": "5.3.6_1"
+            "version": "5.3.6_2"
           },
           {
             "licenses": [
@@ -966,14 +966,14 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -1006,9 +1006,9 @@
       }
     },
     "2.8-pkg-latest-aarch64": {
-      "app_version": "2.8.32",
+      "app_version": "2.8.32_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:58:33Z",
+      "generated": "2026-12-04T12:34:13Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1270,7 +1270,7 @@
               "LGPL21"
             ],
             "name": "haproxy28",
-            "version": "2.8.32"
+            "version": "2.8.32_1"
           },
           {
             "licenses": [
@@ -1291,14 +1291,14 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -1331,9 +1331,9 @@
       }
     },
     "3.0-lua-pkg-latest-aarch64": {
-      "app_version": "3.0.31",
+      "app_version": "3.0.31_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:58:57Z",
+      "generated": "2026-12-04T12:34:39Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1595,7 +1595,7 @@
               "LGPL21"
             ],
             "name": "haproxy30-lua",
-            "version": "3.0.31"
+            "version": "3.0.31_1"
           },
           {
             "licenses": [
@@ -1609,14 +1609,14 @@
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "lua53",
-            "version": "5.3.6_1"
+            "version": "5.3.6_2"
           },
           {
             "licenses": [
@@ -1630,14 +1630,14 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -1670,9 +1670,9 @@
       }
     },
     "3.0-pkg-latest-aarch64": {
-      "app_version": "3.0.31",
+      "app_version": "3.0.31_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:58:28Z",
+      "generated": "2026-12-04T12:34:09Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1934,7 +1934,7 @@
               "LGPL21"
             ],
             "name": "haproxy30",
-            "version": "3.0.31"
+            "version": "3.0.31_1"
           },
           {
             "licenses": [
@@ -1955,14 +1955,14 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -1997,7 +1997,7 @@
     "3.0-wolfssl-pkg-latest-aarch64": {
       "app_version": "3.0.27",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:59:23Z",
+      "generated": "2026-12-04T12:35:06Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2327,9 +2327,9 @@
       }
     },
     "3.2-lua-pkg-latest-aarch64": {
-      "app_version": "3.2.27",
+      "app_version": "3.2.27_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:58:53Z",
+      "generated": "2026-12-04T12:34:34Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2591,7 +2591,7 @@
               "LGPL21"
             ],
             "name": "haproxy32-lua",
-            "version": "3.2.27"
+            "version": "3.2.27_1"
           },
           {
             "licenses": [
@@ -2605,14 +2605,14 @@
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "lua53",
-            "version": "5.3.6_1"
+            "version": "5.3.6_2"
           },
           {
             "licenses": [
@@ -2626,14 +2626,14 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -2666,9 +2666,9 @@
       }
     },
     "3.2-pkg-latest-aarch64": {
-      "app_version": "3.2.27",
+      "app_version": "3.2.27_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:58:24Z",
+      "generated": "2026-12-04T12:34:05Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2930,7 +2930,7 @@
               "LGPL21"
             ],
             "name": "haproxy32",
-            "version": "3.2.27"
+            "version": "3.2.27_1"
           },
           {
             "licenses": [
@@ -2951,14 +2951,14 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -2993,7 +2993,7 @@
     "3.2-wolfssl-pkg-latest-aarch64": {
       "app_version": "3.2.23",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:59:19Z",
+      "generated": "2026-12-04T12:35:01Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3323,9 +3323,9 @@
       }
     },
     "3.3-lua-pkg-latest-aarch64": {
-      "app_version": "3.3.18",
+      "app_version": "3.3.18_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:58:49Z",
+      "generated": "2026-12-04T12:34:30Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3587,7 +3587,7 @@
               "LGPL21"
             ],
             "name": "haproxy33-lua",
-            "version": "3.3.18"
+            "version": "3.3.18_1"
           },
           {
             "licenses": [
@@ -3601,14 +3601,14 @@
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "lua53",
-            "version": "5.3.6_1"
+            "version": "5.3.6_2"
           },
           {
             "licenses": [
@@ -3622,14 +3622,14 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -3662,9 +3662,9 @@
       }
     },
     "3.3-pkg-latest-aarch64": {
-      "app_version": "3.3.18",
+      "app_version": "3.3.18_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:58:20Z",
+      "generated": "2026-12-04T12:34:01Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3926,7 +3926,7 @@
               "LGPL21"
             ],
             "name": "haproxy33",
-            "version": "3.3.18"
+            "version": "3.3.18_1"
           },
           {
             "licenses": [
@@ -3947,14 +3947,14 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -3989,7 +3989,7 @@
     "3.3-wolfssl-pkg-latest-aarch64": {
       "app_version": "3.3.14",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:59:15Z",
+      "generated": "2026-12-04T12:34:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4319,9 +4319,9 @@
       }
     },
     "3.4-lua-pkg-latest-aarch64": {
-      "app_version": "3.4.8",
+      "app_version": "3.4.8_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:58:45Z",
+      "generated": "2026-12-04T12:34:26Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4583,7 +4583,7 @@
               "LGPL21"
             ],
             "name": "haproxy-lua",
-            "version": "3.4.8"
+            "version": "3.4.8_1"
           },
           {
             "licenses": [
@@ -4597,14 +4597,14 @@
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "lua53",
-            "version": "5.3.6_1"
+            "version": "5.3.6_2"
           },
           {
             "licenses": [
@@ -4618,14 +4618,14 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -4658,9 +4658,9 @@
       }
     },
     "3.4-pkg-latest-aarch64": {
-      "app_version": "3.4.8",
+      "app_version": "3.4.8_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:58:15Z",
+      "generated": "2026-12-04T12:33:57Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4922,7 +4922,7 @@
               "LGPL21"
             ],
             "name": "haproxy",
-            "version": "3.4.8"
+            "version": "3.4.8_1"
           },
           {
             "licenses": [
@@ -4943,14 +4943,14 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
@@ -4985,7 +4985,7 @@
     "3.4-wolfssl-pkg-latest-aarch64": {
       "app_version": "3.4.4",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:59:11Z",
+      "generated": "2026-12-04T12:34:52Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5315,9 +5315,9 @@
       }
     },
     "devel-pkg-latest-aarch64": {
-      "app_version": "3.5.d8",
+      "app_version": "3.5.d8_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T00:58:41Z",
+      "generated": "2026-12-04T12:34:21Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5579,7 +5579,7 @@
               "LGPL21"
             ],
             "name": "haproxy-devel",
-            "version": "3.5.d8"
+            "version": "3.5.d8_1"
           },
           {
             "licenses": [
@@ -5600,14 +5600,14 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
