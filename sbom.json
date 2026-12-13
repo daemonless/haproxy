@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T11:01:42Z",
+  "generated": "2026-12-13T22:52:52Z",
   "image": "haproxy",
   "tags": {
     "2.6-lua-pkg-latest-amd64": {
@@ -4658,9 +4658,9 @@
       }
     },
     "3.4-pkg-latest-amd64": {
-      "app_version": "3.4.8_2",
+      "app_version": "3.4.9",
       "arch": "amd64",
-      "generated": "2026-12-04T11:00:53Z",
+      "generated": "2026-12-13T22:51:53Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4725,7 +4725,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -4844,7 +4844,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -4865,7 +4865,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -4922,21 +4922,21 @@
               "LGPL21"
             ],
             "name": "haproxy",
-            "version": "3.4.8_2"
+            "version": "3.4.9"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
