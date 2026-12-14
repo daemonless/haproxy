@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-10T10:34:21Z",
+  "generated": "2026-12-14T02:45:40Z",
   "image": "haproxy",
   "tags": {
     "2.6-lua-pkg-latest-aarch64": {
       "app_version": "2.6.36_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:56:53Z",
+      "generated": "2026-12-14T02:18:38Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -344,7 +344,7 @@
     "2.6-pkg-latest-aarch64": {
       "app_version": "2.6.36_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:56:19Z",
+      "generated": "2026-12-14T02:18:05Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -669,7 +669,7 @@
     "2.8-lua-pkg-latest-aarch64": {
       "app_version": "2.8.32_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:56:48Z",
+      "generated": "2026-12-14T02:18:34Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1008,7 +1008,7 @@
     "2.8-pkg-latest-aarch64": {
       "app_version": "2.8.32_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:56:15Z",
+      "generated": "2026-12-14T02:18:01Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1333,7 +1333,7 @@
     "3.0-lua-pkg-latest-aarch64": {
       "app_version": "3.0.31_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:56:44Z",
+      "generated": "2026-12-14T02:18:29Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1672,7 +1672,7 @@
     "3.0-pkg-latest-aarch64": {
       "app_version": "3.0.31_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:56:09Z",
+      "generated": "2026-12-14T02:17:55Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1997,7 +1997,7 @@
     "3.0-wolfssl-pkg-latest-aarch64": {
       "app_version": "3.0.27_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:57:14Z",
+      "generated": "2026-12-14T02:18:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2329,7 +2329,7 @@
     "3.2-lua-pkg-latest-aarch64": {
       "app_version": "3.2.27_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:56:39Z",
+      "generated": "2026-12-14T02:18:25Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2668,7 +2668,7 @@
     "3.2-pkg-latest-aarch64": {
       "app_version": "3.2.27_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:56:05Z",
+      "generated": "2026-12-14T02:17:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2993,7 +2993,7 @@
     "3.2-wolfssl-pkg-latest-aarch64": {
       "app_version": "3.2.23_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:57:08Z",
+      "generated": "2026-12-14T02:18:53Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3325,7 +3325,7 @@
     "3.3-lua-pkg-latest-aarch64": {
       "app_version": "3.3.18_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:56:35Z",
+      "generated": "2026-12-14T02:18:21Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3664,7 +3664,7 @@
     "3.3-pkg-latest-aarch64": {
       "app_version": "3.3.18_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:56:00Z",
+      "generated": "2026-12-14T02:17:46Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3989,7 +3989,7 @@
     "3.3-wolfssl-pkg-latest-aarch64": {
       "app_version": "3.3.14_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:57:04Z",
+      "generated": "2026-12-14T02:18:48Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4321,7 +4321,7 @@
     "3.4-lua-pkg-latest-aarch64": {
       "app_version": "3.4.8_2",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:56:29Z",
+      "generated": "2026-12-14T02:18:16Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4660,7 +4660,7 @@
     "3.4-pkg-latest-aarch64": {
       "app_version": "3.4.8_2",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:55:55Z",
+      "generated": "2026-12-14T02:17:42Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4985,7 +4985,7 @@
     "3.4-wolfssl-pkg-latest-aarch64": {
       "app_version": "3.4.4_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:56:59Z",
+      "generated": "2026-12-14T02:18:43Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5317,7 +5317,7 @@
     "devel-pkg-latest-aarch64": {
       "app_version": "3.5.d8_1",
       "arch": "aarch64",
-      "generated": "2026-12-10T09:56:25Z",
+      "generated": "2026-12-14T02:18:10Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
