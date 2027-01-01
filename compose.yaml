@@ -3,7 +3,7 @@ name: haproxy
 x-daemonless:
   title: "HAProxy"
   icon: ":material-server-network:"
-  category: "Infrastructure"
+  category: "Networking"
   description: "Reliable, high performance TCP/HTTP load balancer and reverse proxy."
   upstream_url: "https://github.com/haproxy/haproxy"
   web_url: "https://www.haproxy.org/"
